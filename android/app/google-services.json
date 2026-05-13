@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "431655301237",
+    "project_id": "traweltawau",
+    "storage_bucket": "traweltawau.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431655301237:android:63910cf3d352377ba3c83c",
+        "android_client_info": {
+          "package_name": "com.company.traveltawau"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "431655301237-ejt7g2mujfruuorjdrpv69ph7okfg36e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_fLdiFZr45Aqr-IJTjkTgfKG0cmQFiSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "431655301237-ejt7g2mujfruuorjdrpv69ph7okfg36e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431655301237:android:670de8290da3b93da3c83c",
+        "android_client_info": {
+          "package_name": "com.traveltawau.travel_tawau"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "431655301237-ejt7g2mujfruuorjdrpv69ph7okfg36e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_fLdiFZr45Aqr-IJTjkTgfKG0cmQFiSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "431655301237-ejt7g2mujfruuorjdrpv69ph7okfg36e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

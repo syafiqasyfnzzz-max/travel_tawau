@@ -1,0 +1,112 @@
+TRAVEL TAWAU - MOBILE BOOKING SYSTEM
+=====================================
+
+PROJECT TYPE: iOS & Android Mobile Application
+BACKEND: PHP with XAMPP MySQL Database
+FRAMEWORK OPTIONS: React Native / Flutter / Native
+
+---
+
+EXISTING MOBILE SCREENS (From Design):
+
+1. Login Screen (Mobile)
+    - Select user roles for admin or tourist and using email and password to login
+    - Mobile-optimized UI with touch interactions
+    - Biometric authentication support (Face ID/Touch ID)
+
+2. Discovery/Browse Destination Screen (Mobile)
+    - Discovery home page with filtering places for hiking trails, hidden gem for beach, camping site, picnic site and local homestay
+    - Horizontal scrolling category filters
+    - Vertical scrolling destination cards
+    - Pull-to-refresh functionality
+
+3. Destination Details Screen (Mobile)
+    - Location details with share and like buttons
+    - Massive hero image area with swipe gallery
+    - Detailed stats cards (duration, distance, sample reviews)
+    - Direct contact via WhatsApp for homestay owner
+    - Native map integration
+
+4. Write a Review Screen (Mobile)
+    - Modal or full-screen review form
+    - For tourist or local people to rate experience and make a review about that place
+    - Star rating component
+    - Photo upload from camera or gallery
+    - Character counter
+
+5. Admin Dashboard Screen (Mobile)
+    - Shows metrics cards, bar chart, navigation menu
+    - Touch-optimized admin controls
+    - Quick action buttons
+    - Weekly engagement chart
+
+6. Manage Listing Screen (Mobile)
+    - List of destinations with edit/delete buttons
+    - Can add new places
+    - Swipeable cards for quick actions
+    - Search and filter functionality
+
+7. Edit Listing Screen (Mobile)
+    - Complete form with photo upload from camera/gallery
+    - Fields: name, category, difficulty, description
+    - Mobile-optimized form inputs
+    - Image picker with multiple selection
+
+8. Review Moderation Screen (Mobile)
+    - Review management with spam detection
+    - Approve/delete actions with swipe gestures
+    - Push notifications for new reviews
+    - Bulk action support
+
+---
+
+ADDITIONAL MOBILE SCREENS NEEDED (22+ more screens):
+- Registration Screen
+- Forgot/Reset Password
+- User Profile & Edit Profile
+- Favorites/Bookmarks
+- Booking Form, Confirmation, List, Details
+- Search & Filters
+- All Reviews for Destination
+- Messages/Chat
+- Notifications
+- Settings
+- Category View
+- Admin Analytics
+- Admin User Management
+- And more...
+
+TOTAL: 30+ Mobile Screens
+
+---
+
+MOBILE APP FEATURES:
+- Native camera integration
+- GPS/Location services
+- Push notifications
+- Offline mode with caching
+- Biometric authentication
+- Deep linking
+- Share to social media/WhatsApp
+- QR code for booking check-in
+- Pull-to-refresh
+- Swipe gestures
+- Bottom tab navigation
+- Stack navigation
+
+---
+
+BACKEND API:
+- RESTful API built with PHP
+- MySQL database (XAMPP)
+- JWT authentication
+- File upload handling
+- Booking system
+- Review moderation
+- Analytics tracking
+
+See documentation folder for complete details:
+- Complete_UI_Screens.md (all 30+ screens)
+- Mobile_App_Overview.md (mobile architecture)
+- API_Endpoints.md (backend API)
+- Database schema in /database folder

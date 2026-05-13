@@ -1,0 +1,14 @@
+﻿Options -Indexes
+DirectoryIndex index.php
+
+RewriteEngine On
+
+# Pass Authorization header through to PHP (required for JWT)
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Do not rewrite direct file requests (e.g. index.php itself)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Route all other requests to index.php
+RewriteRule ^(.*)$ index.php [QSA,L]
