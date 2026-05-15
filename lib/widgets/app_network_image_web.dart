@@ -1,5 +1,7 @@
 // Web implementation: uses HtmlElementView to render <img> tag directly
 // This bypasses CanvasKit CORS restrictions for cross-origin images like Google Drive
+// ignore_for_file: deprecated_member_use
+
 import 'package:flutter/material.dart';
 // ignore: avoid_web_libraries_in_flutter
 import 'dart:html' as html;

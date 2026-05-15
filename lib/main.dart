@@ -269,8 +269,7 @@ class _SplashScreenState extends State<SplashScreen>
 
   late Animation<double> _logoScale;
   late Animation<double> _logoFade;
-  late Animation<Offset> _textSlide;
-  late Animation<double> _textFade;
+  
 
   @override
   void initState() {
@@ -302,26 +301,6 @@ class _SplashScreenState extends State<SplashScreen>
     ).animate(
       CurvedAnimation(
         parent: _logoController,
-        curve: Curves.easeIn,
-      ),
-    );
-
-    _textSlide = Tween<Offset>(
-      begin: const Offset(0, 0.35),
-      end: Offset.zero,
-    ).animate(
-      CurvedAnimation(
-        parent: _textController,
-        curve: Curves.easeOut,
-      ),
-    );
-
-    _textFade = Tween<double>(
-      begin: 0.0,
-      end: 1.0,
-    ).animate(
-      CurvedAnimation(
-        parent: _textController,
         curve: Curves.easeIn,
       ),
     );
@@ -471,7 +450,7 @@ class _SplashScreenState extends State<SplashScreen>
                           Row(
                             mainAxisAlignment: MainAxisAlignment.center,
                             children: [
-                              Icon(
+                              const Icon(
                                 Icons.public,
                                 color: AppTheme.primary,
                                 size: 18,

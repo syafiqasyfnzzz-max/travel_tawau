@@ -1,7 +1,5 @@
 import 'package:flutter/foundation.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:travel_tawau/config/app_config.dart';
-import 'package:travel_tawau/services/api_client.dart';
 /// Data model for a single {date/label, count} chart point.
 class ChartPoint {
   final String label;
@@ -11,7 +9,6 @@ class ChartPoint {
 
 /// Provider for the Analytics screen.
 class AnalyticsProvider with ChangeNotifier {
-  final ApiClient _api = ApiClient();
 
   bool _isLoading = false;
   String? _error;
@@ -127,13 +124,13 @@ class AnalyticsProvider with ChangeNotifier {
 
       // Mock views over time
       _viewsOverTime = [
-        ChartPoint('Mon', 12),
-        ChartPoint('Tue', 19),
-        ChartPoint('Wed', 15),
-        ChartPoint('Thu', 22),
-        ChartPoint('Fri', 30),
-        ChartPoint('Sat', 45),
-        ChartPoint('Sun', 38),
+        const ChartPoint('Mon', 12),
+        const ChartPoint('Tue', 19),
+        const ChartPoint('Wed', 15),
+        const ChartPoint('Thu', 22),
+        const ChartPoint('Fri', 30),
+        const ChartPoint('Sat', 45),
+        const ChartPoint('Sun', 38),
       ];
 
     } catch (e) {
@@ -143,17 +140,5 @@ class AnalyticsProvider with ChangeNotifier {
       _isLoading = false;
       notifyListeners();
     }
-  }
-
-  List<ChartPoint> _mapPoints(
-    List items, {
-    required String labelKey,
-    required String valueKey,
-  }) {
-    return items.map<ChartPoint>((item) {
-      final label = item[labelKey]?.toString() ?? '';
-      final value = ((item[valueKey] as num?) ?? 0).toDouble();
-      return ChartPoint(label, value);
-    }).toList();
   }
 }

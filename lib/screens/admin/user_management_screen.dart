@@ -2,8 +2,6 @@
 import 'package:travel_tawau/utils/app_nav.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:travel_tawau/config/app_theme.dart';
-import 'package:travel_tawau/config/app_config.dart';
-import 'package:travel_tawau/services/api_client.dart';
 import 'package:travel_tawau/utils/formatter.dart';
 /// User Management Screen - Admin view/manage all users
 class UserManagementScreen extends StatefulWidget {
@@ -14,7 +12,7 @@ class UserManagementScreen extends StatefulWidget {
 }
 
 class _UserManagementScreenState extends State<UserManagementScreen> {
-  final ApiClient _api = ApiClient();
+
   List<Map<String, dynamic>> _users = [];
   bool _isLoading = true;
   String _filterRole = 'all';

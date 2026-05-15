@@ -3,7 +3,6 @@ import 'package:provider/provider.dart';
 import 'package:travel_tawau/config/app_theme.dart';
 import 'package:travel_tawau/utils/validator.dart';
 import 'package:travel_tawau/providers/auth_provider.dart';
-import 'package:travel_tawau/widgets/custom_button.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});

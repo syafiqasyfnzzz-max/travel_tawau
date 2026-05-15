@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:travel_tawau/widgets/app_network_image.dart';
 import 'package:travel_tawau/models/destination.dart';
 import 'package:travel_tawau/config/app_theme.dart';
-import 'package:travel_tawau/config/app_config.dart';
 import 'package:travel_tawau/widgets/difficulty_badge.dart';
 import 'package:flutter_rating_bar/flutter_rating_bar.dart';
 

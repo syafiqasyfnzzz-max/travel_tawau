@@ -4,7 +4,6 @@ import 'package:provider/provider.dart';
 import 'package:travel_tawau/config/app_theme.dart';
 import 'package:travel_tawau/providers/auth_provider.dart';
 import 'package:travel_tawau/utils/validator.dart';
-import 'package:travel_tawau/widgets/custom_button.dart';
 
 /// Register Screen — premium glassmorphism matching Login
 class RegisterScreen extends StatefulWidget {

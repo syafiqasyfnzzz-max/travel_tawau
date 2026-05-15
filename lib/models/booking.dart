@@ -62,7 +62,7 @@ class Booking {
         createdAt: json['created_at'] != null ? (json['created_at'] is Timestamp ? (json['created_at'] as Timestamp).toDate() : DateTime.tryParse(json['created_at'].toString()) ?? DateTime.now()) : DateTime.now(),
       );
     } catch (e) {
-      print('fromFirestore error for doc ${doc.id}, data: $json, error: $e');
+      ('fromFirestore error for doc ${doc.id}, data: $json, error: $e');
       // Return a minimal placeholder booking instead of crashing
       return Booking(
         id: doc.id,
